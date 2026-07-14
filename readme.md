@@ -2,12 +2,13 @@
 download the zip and drag the badapple_datapack folder into saves/yourworld/datapacks
 
 #### commands
-```/function bad_apple:setup```
-<sup>only tested while standing on a flat surface</sup>
+```/function bad_apple:setup``` <sup>(only tested while standing on a flat surface)</sup>
+
 ```/function bad_apple:start```
+
 ```/function bad_apple:stop```
 
----
+
 
 ## for the curious
 
