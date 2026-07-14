@@ -1,0 +1,12 @@
+execute at @e[type=minecraft:marker,tag=badapple_anchor,limit=1] run setblock ~30 ~ ~18 minecraft:oxidized_copper_bulb[lit=true]
+execute at @e[type=minecraft:marker,tag=badapple_anchor,limit=1] run setblock ~33 ~ ~19 minecraft:exposed_copper_bulb[lit=true]
+execute at @e[type=minecraft:marker,tag=badapple_anchor,limit=1] run setblock ~27 ~ ~22 minecraft:weathered_copper_bulb[lit=true]
+execute at @e[type=minecraft:marker,tag=badapple_anchor,limit=1] run setblock ~36 ~ ~27 minecraft:oxidized_copper_bulb[lit=true]
+execute at @e[type=minecraft:marker,tag=badapple_anchor,limit=1] run setblock ~30 ~ ~29 minecraft:weathered_copper_bulb[lit=true]
+execute at @e[type=minecraft:marker,tag=badapple_anchor,limit=1] run setblock ~36 ~ ~29 minecraft:weathered_copper_bulb[lit=true]
+execute at @e[type=minecraft:marker,tag=badapple_anchor,limit=1] run setblock ~30 ~ ~30 minecraft:exposed_copper_bulb[lit=true]
+execute at @e[type=minecraft:marker,tag=badapple_anchor,limit=1] run setblock ~37 ~ ~47 minecraft:exposed_copper_bulb[lit=true]
+execute at @e[type=minecraft:marker,tag=badapple_anchor,limit=1] run setblock ~37 ~ ~48 minecraft:exposed_copper_bulb[lit=true]
+execute at @e[type=minecraft:marker,tag=badapple_anchor,limit=1] run setblock ~28 ~ ~49 minecraft:weathered_copper_bulb[lit=true]
+execute at @e[type=minecraft:marker,tag=badapple_anchor,limit=1] run setblock ~28 ~ ~60 minecraft:copper_bulb[lit=false]
+schedule function badapple:frame_2132 1t
