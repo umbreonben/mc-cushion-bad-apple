@@ -1,0 +1,20 @@
+execute at @e[type=minecraft:marker,tag=badapple_anchor,limit=1] run setblock ~30 ~ ~8 minecraft:sculk_catalyst
+execute at @e[type=minecraft:marker,tag=badapple_anchor,limit=1] run setblock ~31 ~ ~8 minecraft:exposed_copper_bulb[lit=true]
+execute at @e[type=minecraft:marker,tag=badapple_anchor,limit=1] run setblock ~32 ~ ~8 minecraft:exposed_copper_bulb[lit=true]
+execute at @e[type=minecraft:marker,tag=badapple_anchor,limit=1] run setblock ~33 ~ ~8 minecraft:oxidized_copper_bulb[lit=true]
+execute at @e[type=minecraft:marker,tag=badapple_anchor,limit=1] run setblock ~29 ~ ~9 minecraft:oxidized_copper_bulb[lit=true]
+execute at @e[type=minecraft:marker,tag=badapple_anchor,limit=1] run setblock ~30 ~ ~9 minecraft:copper_bulb[lit=true]
+execute at @e[type=minecraft:marker,tag=badapple_anchor,limit=1] run setblock ~29 ~ ~10 minecraft:crying_obsidian
+execute at @e[type=minecraft:marker,tag=badapple_anchor,limit=1] run setblock ~29 ~ ~11 minecraft:respawn_anchor[charges=3]
+execute at @e[type=minecraft:marker,tag=badapple_anchor,limit=1] run setblock ~29 ~ ~12 minecraft:weathered_copper_bulb[lit=true]
+execute at @e[type=minecraft:marker,tag=badapple_anchor,limit=1] run setblock ~30 ~ ~12 minecraft:copper_bulb[lit=true]
+execute at @e[type=minecraft:marker,tag=badapple_anchor,limit=1] run setblock ~33 ~ ~12 minecraft:copper_bulb[lit=true]
+execute at @e[type=minecraft:marker,tag=badapple_anchor,limit=1] run setblock ~34 ~ ~12 minecraft:magma_block
+execute at @e[type=minecraft:marker,tag=badapple_anchor,limit=1] run setblock ~30 ~ ~13 minecraft:furnace[lit=true]
+execute at @e[type=minecraft:marker,tag=badapple_anchor,limit=1] run setblock ~31 ~ ~13 minecraft:copper_bulb[lit=true]
+execute at @e[type=minecraft:marker,tag=badapple_anchor,limit=1] run setblock ~32 ~ ~13 minecraft:copper_bulb[lit=true]
+execute at @e[type=minecraft:marker,tag=badapple_anchor,limit=1] run setblock ~33 ~ ~13 minecraft:weathered_copper_bulb[lit=true]
+execute at @e[type=minecraft:marker,tag=badapple_anchor,limit=1] run setblock ~30 ~ ~14 minecraft:magma_block
+execute at @e[type=minecraft:marker,tag=badapple_anchor,limit=1] run setblock ~31 ~ ~14 minecraft:respawn_anchor[charges=3]
+execute at @e[type=minecraft:marker,tag=badapple_anchor,limit=1] run setblock ~32 ~ ~14 minecraft:respawn_anchor[charges=2]
+schedule function badapple:frame_3948 1t

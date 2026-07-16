@@ -1,0 +1,24 @@
+execute at @e[type=minecraft:marker,tag=badapple_anchor,limit=1] run setblock ~35 ~ ~19 minecraft:copper_bulb[lit=false]
+execute at @e[type=minecraft:marker,tag=badapple_anchor,limit=1] run setblock ~26 ~ ~31 minecraft:oxidized_copper_bulb[lit=true]
+execute at @e[type=minecraft:marker,tag=badapple_anchor,limit=1] run setblock ~27 ~ ~31 minecraft:oxidized_copper_bulb[lit=true]
+execute at @e[type=minecraft:marker,tag=badapple_anchor,limit=1] run setblock ~38 ~ ~31 minecraft:sculk_catalyst
+execute at @e[type=minecraft:marker,tag=badapple_anchor,limit=1] run setblock ~37 ~ ~32 minecraft:respawn_anchor[charges=2]
+execute at @e[type=minecraft:marker,tag=badapple_anchor,limit=1] run setblock ~38 ~ ~32 minecraft:crying_obsidian
+execute at @e[type=minecraft:marker,tag=badapple_anchor,limit=1] run setblock ~26 ~ ~33 minecraft:sculk_catalyst
+execute at @e[type=minecraft:marker,tag=badapple_anchor,limit=1] run setblock ~27 ~ ~33 minecraft:respawn_anchor[charges=3]
+execute at @e[type=minecraft:marker,tag=badapple_anchor,limit=1] run setblock ~28 ~ ~33 minecraft:weathered_copper_bulb[lit=true]
+execute at @e[type=minecraft:marker,tag=badapple_anchor,limit=1] run setblock ~36 ~ ~33 minecraft:respawn_anchor[charges=2]
+execute at @e[type=minecraft:marker,tag=badapple_anchor,limit=1] run setblock ~37 ~ ~33 minecraft:sculk_catalyst
+execute at @e[type=minecraft:marker,tag=badapple_anchor,limit=1] run setblock ~27 ~ ~34 minecraft:respawn_anchor[charges=3]
+execute at @e[type=minecraft:marker,tag=badapple_anchor,limit=1] run setblock ~26 ~ ~37 minecraft:crying_obsidian
+execute at @e[type=minecraft:marker,tag=badapple_anchor,limit=1] run setblock ~25 ~ ~39 minecraft:sculk_catalyst
+execute at @e[type=minecraft:marker,tag=badapple_anchor,limit=1] run setblock ~25 ~ ~40 minecraft:respawn_anchor[charges=3]
+execute at @e[type=minecraft:marker,tag=badapple_anchor,limit=1] run setblock ~25 ~ ~46 minecraft:exposed_copper_bulb[lit=true]
+execute at @e[type=minecraft:marker,tag=badapple_anchor,limit=1] run setblock ~25 ~ ~51 minecraft:respawn_anchor[charges=2]
+execute at @e[type=minecraft:marker,tag=badapple_anchor,limit=1] run setblock ~25 ~ ~52 minecraft:oxidized_copper_bulb[lit=true]
+execute at @e[type=minecraft:marker,tag=badapple_anchor,limit=1] run setblock ~26 ~ ~53 minecraft:exposed_copper_bulb[lit=true]
+execute at @e[type=minecraft:marker,tag=badapple_anchor,limit=1] run setblock ~38 ~ ~53 minecraft:crying_obsidian
+execute at @e[type=minecraft:marker,tag=badapple_anchor,limit=1] run setblock ~25 ~ ~59 minecraft:respawn_anchor[charges=3]
+execute at @e[type=minecraft:marker,tag=badapple_anchor,limit=1] run setblock ~24 ~ ~61 minecraft:oxidized_copper_bulb[lit=true]
+execute at @e[type=minecraft:marker,tag=badapple_anchor,limit=1] run setblock ~24 ~ ~63 minecraft:crying_obsidian
+schedule function badapple:frame_1603 1t
